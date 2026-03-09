@@ -3,6 +3,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import CommissionerMessage from './components/CommissionerMessage';
 import About from './components/About';
+import SafetyAwareness from './components/SafetyAwareness';
 import Zones from './components/Zones';
 import MapSection from './components/MapSection';
 import PoliceStations from './components/PoliceStations';
@@ -18,6 +19,7 @@ function App() {
                 <Hero />
                 <CommissionerMessage />
                 <About />
+                <SafetyAwareness />
                 <Zones />
                 <MapSection />
                 <PoliceStations />
